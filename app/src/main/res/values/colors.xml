@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础颜色定义 -->
+    <color name="primary_text">#FF000000</color>      <!-- 主要文本颜色 - 黑色 -->
+    <color name="secondary_text">#8A000000</color>    <!-- 时间戳颜色 - 半透明黑 -->
+    <color name="accent_text">#FF4081</color>         <!-- 强调文本颜色 - 粉色 -->
+    <color name="error_text">#FF0000</color>          <!-- 错误文本颜色 - 红色 -->
+    <color name="success_text">#4CAF50</color>        <!-- 成功文本颜色 - 绿色 -->
+    <color name="warning_text">#FF9800</color>        <!-- 警告文本颜色 - 橙色 -->
+
+    <!-- 主题相关颜色 -->
+    <color name="text_color_light_theme">#000000</color>      <!-- 浅色主题文本 -->
+    <color name="text_color_dark_theme">#FFFFFF</color>       <!-- 深色主题文本 -->
+</resources>
